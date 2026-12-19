@@ -1,6 +1,8 @@
 # Lantern Skiff — Dawn Courier
 
-[![make.fun](https://make.fun/badge.svg)](https://make.fun/bounty/best-flight-game-20261219-1200)
+[![make.fun · best-flight-game-20261219-1200](https://make.fun/badge/best-flight-game-20261219-1200.svg)](https://make.fun/bounty/best-flight-game-20261219-1200?utm_source=github&utm_medium=readme&utm_campaign=best-flight-game-20261219-1200)
+[![rank](https://make.fun/badge/best-flight-game-20261219-1200/mrrrph00/lantern-skiff/rank.svg)](https://make.fun/bounty/best-flight-game-20261219-1200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-flight-game-20261219-1200)
+[![reward](https://make.fun/badge/best-flight-game-20261219-1200/mrrrph00/lantern-skiff/reward.svg)](https://make.fun/bounty/best-flight-game-20261219-1200?utm_source=github&utm_medium=readme&utm_campaign=best-flight-game-20261219-1200)
 
 An original browser flight game for the make.fun bounty
 [Make the best flight game](https://make.fun/bounty/best-flight-game-20261219-1200).
